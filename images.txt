@@ -3,3 +3,4 @@ nginx:latest
 apache/rocketmq:latest
 redis:latest
 postgres:17.5
+ghcr.io/goauthentik/server:2025.6.4
