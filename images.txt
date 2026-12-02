@@ -1,1 +1,1 @@
-percona/proxysql
+proxysql/proxysql
