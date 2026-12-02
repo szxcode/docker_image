@@ -1,1 +1,1 @@
-ghcr.io/goauthentik/server:2025.6.4
+percona/proxysql:latest
